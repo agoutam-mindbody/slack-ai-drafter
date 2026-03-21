@@ -1,0 +1,41 @@
+{
+  "display_information": {
+    "name": "Slack AI Drafter",
+    "description": "Draft Slack replies with Claude on Amazon Bedrock. Local Socket Mode app.",
+    "background_color": "#2c2d30"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "AI Drafter",
+      "always_online": true
+    },
+    "shortcuts": [
+      {
+        "name": "Draft Reply with AI",
+        "type": "message",
+        "callback_id": "draft_from_message",
+        "description": "Select messages, tone, and instructions to generate a draft reply"
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": [
+        "channels:history",
+        "chat:write",
+        "groups:history",
+        "im:history",
+        "mpim:history",
+        "users:read"
+      ]
+    }
+  },
+  "settings": {
+    "interactivity": {
+      "is_enabled": true
+    },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": true,
+    "token_rotation_enabled": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "slack-ai-drafter",
+  "version": "2.0.0",
+  "description": "Slack AI Draft Reply Assistant",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "build:watch": "tsc -w -p .",
+    "start": "npm run build && node --env-file=.env dist/app.js",
+    "dev": "npm run build && node --env-file=.env --watch dist/app.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.995.0",
+    "@slack/bolt": "^4.6.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node18": "^18.2.6",
+    "@types/node": "^22",
+    "typescript": "^5.7.0"
+  }
+}
